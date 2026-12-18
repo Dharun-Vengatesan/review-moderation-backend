@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Backend API for the FSD-04 Review Moderation Platform (MERN Stack)",
   "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
