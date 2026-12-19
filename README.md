@@ -7,6 +7,7 @@ Standalone Express.js + MongoDB (Mongoose) backend service for the **Review Mode
 ## Live Deployment Links
 
 - **Live Backend URL (Render)**: https://review-moderation-backend-85pr.onrender.com
+- **Live Swagger Docs**: https://review-moderation-backend-85pr.onrender.com/api-docs
 - **Live Health Endpoint**: https://review-moderation-backend-85pr.onrender.com/api/health
 - **Live Frontend URL (Vercel)**: https://review-moderation-frontend-phi.vercel.app
 - **Frontend GitHub Repo**: https://github.com/Dharun-Vengatesan/review-moderation-frontend
